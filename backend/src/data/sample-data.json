@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "user-demo-1",
+      "email": "demo@hairtracker.app",
+      "createdAt": "2026-02-01T10:00:00.000Z"
+    }
+  ],
+  "profiles": [
+    {
+      "userId": "user-demo-1",
+      "name": "Demo User",
+      "age": 33,
+      "gender": "male",
+      "hairType": "wavy",
+      "treatmentHistory": "none",
+      "createdAt": "2026-02-01T10:05:00.000Z"
+    }
+  ],
+  "photos": [
+    {
+      "id": "photo-demo-1",
+      "userId": "user-demo-1",
+      "scalpLocation": "frontal",
+      "capturedAt": "2026-02-10T10:00:00.000Z",
+      "analysis": {
+        "densityScore": 62,
+        "thinningPattern": "mild_recession",
+        "riskLevel": "moderate",
+        "potentialType": "androgenetic_alopecia",
+        "confidence": 0.61,
+        "advice": "Consider consulting a dermatologist for baseline assessment."
+      }
+    },
+    {
+      "id": "photo-demo-2",
+      "userId": "user-demo-1",
+      "scalpLocation": "frontal",
+      "capturedAt": "2026-02-24T10:00:00.000Z",
+      "analysis": {
+        "densityScore": 66,
+        "thinningPattern": "stable",
+        "riskLevel": "low",
+        "potentialType": "no_strong_pattern",
+        "confidence": 0.57,
+        "advice": "Progress looks stable. Continue consistent tracking."
+      }
+    }
+  ],
+  "treatments": [
+    {
+      "id": "tx-demo-1",
+      "userId": "user-demo-1",
+      "name": "Minoxidil 5%",
+      "dosage": "1 ml",
+      "frequency": "twice_daily",
+      "loggedAt": "2026-02-10T11:00:00.000Z"
+    }
+  ]
+}
